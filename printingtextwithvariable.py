@@ -1,0 +1,5 @@
+name = input("What's your name?")
+print(f"Hello {name} and welcome to CT8")
+input()
+favorite_season = input("What's your favorite season?")
+print(f"Your favoite season is {favorite_season}!🌸☀️🍂❄️")
